@@ -1,0 +1,35 @@
+FOLDER = "F:/playv2/python 更新资料/2026美金"
+PRE_FOLDER = "F:/playv2/python 更新资料/2025美金"
+OUTPUT = "F:/playv2/output"
+ORDER_NO = "F:/playv2/python 更新资料/Dept summary/UBI ORDER NO 2026 - Core.xlsx"
+HALLOWEEN = r"F:\playv2\python 更新资料\Dept summary\Halloween Purchased Summary 2026.xlsx"
+CHRISTMAS = r"F:\playv2\python 更新资料\Dept summary\Christmas Purchased Summary 2026.xlsx"
+ORDER_NO_PRE = "F:/playv2/python 更新资料/Dept summary/UBI ORDER NO 2025 - Core.xlsx"
+HALLOWEEN_PRE = r"F:\playv2\python 更新资料\Dept summary\Halloween Purchased Summary 2025.xlsx"
+CHRISTMAS_PRE = r"F:\playv2\python 更新资料\Dept summary\Christmas Purchased Summary 2025.xlsx"
+# ORDER_NO_PRE_PRE = "F:/playv2/python 更新资料/Dept summary/UBI ORDER NO 2024 - Core.xlsx"
+# HALLOWEEN_PRE_PRE = "F:\playv2\python 更新资料\Dept summary\Halloween Purchased Summary 2024.xlsx"
+# CHRISTMAS_PRE_PRE = "F:\playv2\python 更新资料\Dept summary\Christmas Purchased Summary 2024.xlsx"
+ORDER_NO_PRE_PRE = ""
+HALLOWEEN_PRE_PRE = ""
+CHRISTMAS_PRE_PRE = ""
+OCEAN_FREIGHT_PAYMENT_FOLDER = r"F:\playv2\python 更新资料\海运费支出 大汇总"
+ORDER_CONTRACT_COLUMN_NAME = "ORDER NO"
+HALLOWEEN_CONTRACT_COLUMN_NAME = "A/C REF."
+CHRISTMAS_CONTRACT_COLUMN_NAME = "Purchased\nRef No."
+ORDER_AMOUNT_COLUMN_NAME = "TOTAL VALUE"
+HALLOWEEN_AMOUNT_COLUMN_NAME = " AMOUNT "
+CHRISTMAS_AMOUNT_COLUMN_NAME = "Order\nAmount"
+NUMBER_FORMAT = '$#,##0.00_);[red]($#,##0.00)'
+
+SUMMARY = 0
+RECEIVING_REPORT = 1
+PAYMENT_NOTE = 0
+DEPOSIT_AND_AP_DETAIL = 0
+OCEAN_FREIGHT_PAYMENT_SUMMARY = 0
+CURRENT_YEAR = 2026
+
+TESTPATH = "F:/playv2/一/2024 USD Payment statement summary.xlsx"
+TESTFILE = "F:/playv2/一/2024美金/7月/UBL240703.xlsx"
+TESTSHEET = ""
+RECEIVING_REPORT_MONTH = [1,2,3,4,5,6,7,8,9,10,11,12]
